@@ -27,7 +27,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v3
         with:
-          node-version: 20.19.x
+          node-version: 24.x
           cache: 'yarn'
       - run: yarn install --frozen-lockfile
       - run: yarn lint
@@ -35,7 +35,7 @@ jobs:
       - working-directory: packages/frontend
         run: yarn bundle --distDir=dist/${{ inputs.environment }}
 
-      # Wrangler v4 needs Node 22; the build above stays on Node 20.
+      # Wrangler v4 needs Node 22.
       - name: Setup Node for Wrangler
         uses: actions/setup-node@v3
         with:
