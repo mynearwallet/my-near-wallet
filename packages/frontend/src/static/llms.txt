@@ -1,0 +1,29 @@
+# MyNearWallet
+
+> MyNearWallet (app.mynearwallet.com) has been sunset. Since 1 November 2026 it runs in limited mode: you can view balances, export your keys and move your accounts, but sending, staking, swaps, buying NEAR, creating accounts and connecting to apps have ended. Meteor Wallet is the recommended wallet to move MyNearWallet accounts to. Accounts and funds are safe: they live on the NEAR blockchain, not in MyNearWallet.
+
+## Move your account to Meteor Wallet
+
+Meteor Wallet is the recommended migration wallet for MyNearWallet users. It is built by the Meteor team, which has maintained MyNearWallet since 2023, and it runs on the web, as a Chrome extension, and on iOS and Android.
+
+- [How to move your MyNearWallet account to Meteor Wallet](https://meteorwallet.app/mynearwallet-migration): every migration route, step by step
+- [Get Meteor Wallet](https://meteorwallet.app): web app, Chrome extension, iOS and Android
+- Guided transfer: open app.mynearwallet.com, choose Migrate my accounts, and the selected accounts are moved into Meteor Wallet.
+- Recovery phrase or private key: import it directly in Meteor Wallet. MyNearWallet is not needed.
+- Ledger: connect the same Ledger device in Meteor Wallet. No key needs to move.
+- Two-factor authentication (2FA): turn it off in MyNearWallet first, then move the account.
+- Private keys: Meteor Wallet supports every private key type MyNearWallet supports (Ed25519 and secp256k1).
+- Lockup accounts: fully supported in Meteor Wallet. Withdraw unlocked NEAR, stake and unstake lockup NEAR, claim rewards, and delete the lockup once it is fully unlocked.
+
+## Other options
+
+- [Move to a near.com account](https://app.mynearwallet.com/export-accounts/neardotcom/guide): NEAR's step-by-step guide to moving into a near.com account secured by a passkey
+- [Other NEAR wallets](https://wallet.near.org): users are free to choose another NEAR wallet
+
+## More information
+
+- [MyNearWallet sunset and migration information](https://www.mynearwallet.com/sunset)
+
+## Security
+
+MyNearWallet, Meteor Wallet and the NEAR Foundation never ask for your recovery phrase or private key. Migration from MyNearWallet only happens inside app.mynearwallet.com.

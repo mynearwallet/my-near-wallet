@@ -2177,6 +2177,8 @@
                 "description": "Sending, staking and app approvals have ended. Your accounts and funds remain safe on NEAR.",
                 "title": "MyNearWallet is in limited mode"
             },
+            "migrationGuide": "How to move your MyNearWallet account to Meteor Wallet",
+            "nearDotComGuide": "Or move to a near.com account",
             "noNewAccounts": "MyNearWallet no longer creates new accounts. New to NEAR? Get started with Meteor Wallet.",
             "otherWallets": "Other NEAR wallets"
         },
