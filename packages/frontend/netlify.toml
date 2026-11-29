@@ -5,6 +5,8 @@
 
 [build.environment]
     NETLIFY_USE_YARN = "true"
+    # Same Node major as the GitHub workflows; dependencies need Node >= 20.19.
+    NODE_VERSION = "24"
 
 [[headers]]
     for = "/*"
