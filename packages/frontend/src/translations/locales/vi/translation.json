@@ -1733,6 +1733,7 @@
                 "title": "MyNearWallet đang ở chế độ giới hạn"
             },
             "migrationGuide": "Cách chuyển tài khoản MyNearWallet sang Meteor Wallet",
+            "nearDotComGuide": "Hoặc chuyển sang tài khoản near.com",
             "noNewAccounts": "MyNearWallet không còn tạo tài khoản mới. Mới dùng NEAR? Hãy bắt đầu với Meteor Wallet.",
             "otherWallets": "Các ví NEAR khác"
         },

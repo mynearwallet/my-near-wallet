@@ -91,6 +91,9 @@ export const METEOR_WALLET_SITE_URL = 'https://meteorwallet.app';
 export const METEOR_MIGRATION_GUIDE_URL =
     'https://meteorwallet.app/mynearwallet-migration';
 
+/** NEAR's guide (served by this app) for moving to a near.com account secured by a passkey. */
+export const NEAR_DOT_COM_GUIDE_PATH = '/export-accounts/neardotcom/guide';
+
 /** NEAR's directory of wallets, offered as the secondary choice next to Meteor Wallet. */
 export const NEAR_WALLETS_URL = 'https://wallet.near.org';
 

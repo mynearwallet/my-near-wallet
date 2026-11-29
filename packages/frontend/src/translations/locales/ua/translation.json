@@ -1895,6 +1895,7 @@
                 "title": "MyNearWallet працює в обмеженому режимі"
             },
             "migrationGuide": "Як перенести обліковий запис MyNearWallet у Meteor Wallet",
+            "nearDotComGuide": "Або перейдіть на обліковий запис near.com",
             "noNewAccounts": "MyNearWallet більше не створює нові акаунти. Вперше в NEAR? Почніть із Meteor Wallet.",
             "otherWallets": "Інші гаманці NEAR"
         },

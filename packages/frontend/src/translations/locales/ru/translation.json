@@ -1694,6 +1694,7 @@
                 "title": "MyNearWallet работает в ограниченном режиме"
             },
             "migrationGuide": "Как перенести аккаунт MyNearWallet в Meteor Wallet",
+            "nearDotComGuide": "Или перейдите на аккаунт near.com",
             "noNewAccounts": "MyNearWallet больше не создаёт новые аккаунты. Впервые в NEAR? Начните с Meteor Wallet.",
             "otherWallets": "Другие кошельки NEAR"
         },

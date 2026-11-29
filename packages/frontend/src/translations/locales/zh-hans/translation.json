@@ -2017,6 +2017,7 @@
                 "title": "MyNearWallet 处于受限模式"
             },
             "migrationGuide": "如何把 MyNearWallet 账户迁移到 Meteor Wallet",
+            "nearDotComGuide": "或者迁移到 near.com 账户",
             "noNewAccounts": "MyNearWallet 不再创建新账户。初次使用 NEAR？请从 Meteor Wallet 开始。",
             "otherWallets": "其他 NEAR 钱包"
         },

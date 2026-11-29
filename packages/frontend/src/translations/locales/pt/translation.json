@@ -1799,6 +1799,7 @@
                 "title": "A MyNearWallet está em modo limitado"
             },
             "migrationGuide": "Como transferir sua conta MyNearWallet para a Meteor Wallet",
+            "nearDotComGuide": "Ou mude para uma conta near.com",
             "noNewAccounts": "A MyNearWallet não cria mais novas contas. Novo na NEAR? Comece com a Meteor Wallet.",
             "otherWallets": "Outras carteiras NEAR"
         },

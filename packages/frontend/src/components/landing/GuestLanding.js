@@ -8,6 +8,7 @@ import {
     isSunsetCapabilityEnabled,
     METEOR_MIGRATION_GUIDE_URL,
     METEOR_WALLET_SITE_URL,
+    NEAR_DOT_COM_GUIDE_PATH,
     NEAR_WALLETS_URL,
     SUNSET_LEARN_MORE_URL,
     SUNSET_PHASE,
@@ -249,6 +250,20 @@ export function GuestLanding() {
                                         }
                                     >
                                         {t('sunset.landing.migrationGuide')}
+                                    </a>
+                                </p>
+                                <p className='learn-more-line'>
+                                    <a
+                                        className='learn-more'
+                                        href={NEAR_DOT_COM_GUIDE_PATH}
+                                        onClick={() =>
+                                            trackSunsetNoticeCtaClicked({
+                                                variant: 'guest_landing',
+                                                cta: 'near_dot_com_guide',
+                                            })
+                                        }
+                                    >
+                                        {t('sunset.landing.nearDotComGuide')}
                                     </a>
                                 </p>
                                 <p className='learn-more-line'>

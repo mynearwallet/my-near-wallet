@@ -1757,6 +1757,7 @@
                 "title": "MyNearWallet sınırlı modda"
             },
             "migrationGuide": "MyNearWallet hesabınızı Meteor Wallet'a nasıl taşırsınız",
+            "nearDotComGuide": "Ya da bir near.com hesabına geçin",
             "noNewAccounts": "MyNearWallet artık yeni hesap oluşturmuyor. NEAR'da yeni misiniz? Meteor Wallet ile başlayın.",
             "otherWallets": "Diğer NEAR cüzdanları"
         },
