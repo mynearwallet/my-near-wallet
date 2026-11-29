@@ -6,6 +6,9 @@ on:
       - master
       - testnet
 
+permissions:
+  contents: read
+
 concurrency:
   group: ${{ github.event.pull_request.number }}
   cancel-in-progress: true
@@ -17,7 +20,7 @@ jobs:
       - uses: actions/checkout@v3
       - uses: actions/setup-node@v3
         with:
-          node-version: 18.x
+          node-version: 24.x
           cache: 'yarn'
       - run: yarn install --frozen-lockfile
       - run: yarn lint
