@@ -1693,6 +1693,7 @@
                 "description": "Отправка, стейкинг и подтверждения приложений прекращены. Ваши аккаунты и средства в безопасности в NEAR.",
                 "title": "MyNearWallet работает в ограниченном режиме"
             },
+            "migrationGuide": "Как перенести аккаунт MyNearWallet в Meteor Wallet",
             "noNewAccounts": "MyNearWallet больше не создаёт новые аккаунты. Впервые в NEAR? Начните с Meteor Wallet.",
             "otherWallets": "Другие кошельки NEAR"
         },

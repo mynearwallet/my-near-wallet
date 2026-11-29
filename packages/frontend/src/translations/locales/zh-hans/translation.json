@@ -2016,6 +2016,7 @@
                 "description": "转账、质押和应用批准已结束。您的账户和资金在 NEAR 上依然安全。",
                 "title": "MyNearWallet 处于受限模式"
             },
+            "migrationGuide": "如何把 MyNearWallet 账户迁移到 Meteor Wallet",
             "noNewAccounts": "MyNearWallet 不再创建新账户。初次使用 NEAR？请从 Meteor Wallet 开始。",
             "otherWallets": "其他 NEAR 钱包"
         },

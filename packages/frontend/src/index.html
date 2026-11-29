@@ -53,13 +53,66 @@
             name="google-site-verification"
             content="CLYr3n4Y0ZCVgjur0noRGJzN4VxPsHOaNJzydYQ0IF0"
         />
-        <title>MyNearWallet</title>
+        <title>MyNearWallet is in limited mode – move to Meteor Wallet</title>
+        <meta
+            name="description"
+            content="MyNearWallet has been sunset. Your funds are safe on NEAR. Move your account to Meteor Wallet, the recommended migration wallet, with your recovery phrase, private key or Ledger."
+        />
+        <meta property="og:site_name" content="MyNearWallet" />
+        <meta property="og:type" content="website" />
+        <meta
+            property="og:title"
+            content="MyNearWallet is in limited mode – move to Meteor Wallet"
+        />
+        <meta
+            property="og:description"
+            content="MyNearWallet has been sunset. Your funds are safe on NEAR. Move your account to Meteor Wallet, the recommended migration wallet."
+        />
         <link href="./index.css" rel="stylesheet" />
+        <style>
+            /* The pre-render text in #root (replaced once React mounts). */
+            #root > main a {
+                color: #0072ce;
+                text-decoration: underline;
+            }
+        </style>
     </head>
 
     <body>
         <noscript>You need to enable JavaScript to run this app.</noscript>
-        <div id="root"></div>
+        <!--
+            Shown until React mounts (ReactDOM.render replaces it), and read by crawlers and AI
+            agents that do not run JavaScript. Keep it saying the same as the limited-mode guest
+            landing (GuestLanding.js, sunset.landing.*).
+        -->
+        <div id="root">
+            <main
+                style="max-width: 640px; margin: 80px auto; padding: 0 24px; text-align: center; font-family: Inter, system-ui, sans-serif; color: #3f4045; line-height: 1.6"
+            >
+                <h1 style="font-weight: 600; color: #24272a">MyNearWallet is in limited mode</h1>
+                <p>
+                    MyNearWallet has been sunset. Sending, staking and app approvals have ended.
+                    Your accounts and funds remain safe on NEAR.
+                </p>
+                <p>
+                    MyNearWallet no longer creates new accounts. New to NEAR? Get started with
+                    <a href="https://meteorwallet.app">Meteor Wallet</a>, the recommended wallet
+                    to move to.
+                </p>
+                <p>
+                    Already have an account? Your recovery phrase, private key or Ledger device
+                    works directly in Meteor Wallet.
+                    <a href="https://meteorwallet.app/mynearwallet-migration"
+                        >How to move your MyNearWallet account to Meteor Wallet</a
+                    >
+                </p>
+                <p>
+                    <a href="https://www.mynearwallet.com/sunset">Learn more about the sunset</a>
+                    ·
+                    <a href="https://wallet.near.org">Other NEAR wallets</a>
+                </p>
+            </main>
+        </div>
         <div id="modal-root"></div>
         <!--
             This HTML file is a template.

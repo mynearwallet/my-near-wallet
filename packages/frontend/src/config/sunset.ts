@@ -87,6 +87,10 @@ export const SUNSET_LEARN_MORE_URL = 'https://www.mynearwallet.com/sunset';
  */
 export const METEOR_WALLET_SITE_URL = 'https://meteorwallet.app';
 
+/** Meteor's guide for MyNearWallet users: every way to move an account, step by step. */
+export const METEOR_MIGRATION_GUIDE_URL =
+    'https://meteorwallet.app/mynearwallet-migration';
+
 /** NEAR's directory of wallets, offered as the secondary choice next to Meteor Wallet. */
 export const NEAR_WALLETS_URL = 'https://wallet.near.org';
 

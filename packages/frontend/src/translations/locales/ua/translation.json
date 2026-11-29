@@ -1894,6 +1894,7 @@
                 "description": "Надсилання, стейкінг і підтвердження застосунків припинено. Ваші акаунти й кошти в безпеці в NEAR.",
                 "title": "MyNearWallet працює в обмеженому режимі"
             },
+            "migrationGuide": "Як перенести обліковий запис MyNearWallet у Meteor Wallet",
             "noNewAccounts": "MyNearWallet більше не створює нові акаунти. Вперше в NEAR? Почніть із Meteor Wallet.",
             "otherWallets": "Інші гаманці NEAR"
         },

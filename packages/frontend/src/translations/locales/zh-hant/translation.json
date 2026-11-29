@@ -2016,6 +2016,7 @@
                 "description": "轉帳、質押和應用程式核准已結束。您的帳戶和資金在 NEAR 上依然安全。",
                 "title": "MyNearWallet 處於受限模式"
             },
+            "migrationGuide": "如何將 MyNearWallet 帳戶遷移到 Meteor Wallet",
             "noNewAccounts": "MyNearWallet 不再建立新帳戶。初次使用 NEAR？請從 Meteor Wallet 開始。",
             "otherWallets": "其他 NEAR 錢包"
         },
