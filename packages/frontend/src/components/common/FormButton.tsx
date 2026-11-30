@@ -22,6 +22,15 @@ const CustomButton = styled.button`
         font-size: 14px;
         word-break: keep-all;
 
+        /* renderAsLink: an <a> that must look exactly like the button. */
+        &[href] {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-sizing: border-box;
+        }
+
         :disabled {
             cursor: not-allowed;
         }
@@ -344,6 +353,12 @@ const CustomButton = styled.button`
             display: inline;
             color: #0072ce;
 
+            /* renderAsLink: an <a> needs flex to keep min-height and centre its text like the button. */
+            &[href] {
+                display: inline-flex;
+                align-items: center;
+            }
+
             :hover,
             :focus {
                 color: #0072ce;
@@ -493,6 +508,11 @@ interface IFormButton {
     history?: History;
     size?: string;
     linkTo?: string;
+    /**
+     * Render an external `linkTo` as a real `<a href>` instead of a button that calls
+     * `window.open`, so crawlers and the browser (open in new tab, copy link) see the link.
+     */
+    renderAsLink?: boolean;
     className?: string;
     trackingId?: string;
     id?: string;
@@ -510,6 +530,7 @@ const FormButton = ({
     sendingString,
     size,
     linkTo,
+    renderAsLink = false,
     className,
     id,
     trackingId,
@@ -517,6 +538,30 @@ const FormButton = ({
     style,
 }: RouteComponentProps<{}> & IFormButton) => {
     const history = useHistory();
+    const isExternalLink = !!linkTo && linkTo.toLowerCase().startsWith('http');
+
+    if (renderAsLink && isExternalLink && !disabled) {
+        return (
+            <CustomButton
+                as='a'
+                href={linkTo}
+                target='_blank'
+                rel='noopener noreferrer'
+                id={id}
+                className={classNames([color, size, className])}
+                onClick={(e) => {
+                    onClick && onClick(e);
+                    trackingId && Mixpanel.track(trackingId);
+                }}
+                tabIndex={3}
+                data-test-id={testId}
+                style={style}
+            >
+                {children}
+            </CustomButton>
+        );
+    }
+
     return (
         <CustomButton
             type={type}

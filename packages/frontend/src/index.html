@@ -53,13 +53,63 @@
             name="google-site-verification"
             content="CLYr3n4Y0ZCVgjur0noRGJzN4VxPsHOaNJzydYQ0IF0"
         />
-        <title>MyNearWallet</title>
+        <title>MyNearWallet is in limited mode – move to Meteor Wallet or another wallet</title>
+        <meta
+            name="description"
+            content="MyNearWallet has been sunset and your funds are safe on NEAR. Move your account to Meteor Wallet, built by the team that has maintained MyNearWallet since 2023, or to another NEAR wallet."
+        />
+        <meta property="og:site_name" content="MyNearWallet" />
+        <meta property="og:type" content="website" />
+        <meta
+            property="og:title"
+            content="MyNearWallet is in limited mode – move to Meteor Wallet or another wallet"
+        />
+        <meta
+            property="og:description"
+            content="MyNearWallet has been sunset and your funds are safe on NEAR. Move to Meteor Wallet, built by the team that has maintained MyNearWallet since 2023, or to another NEAR wallet."
+        />
         <link href="./index.css" rel="stylesheet" />
+        <style>
+            /* Crawler-only copy in #root: never shown to visitors, React replaces it on mount. */
+            #crawler-summary {
+                display: none;
+            }
+        </style>
     </head>
 
     <body>
         <noscript>You need to enable JavaScript to run this app.</noscript>
-        <div id="root"></div>
+        <!--
+            Hidden from visitors and replaced when React mounts; read by crawlers and AI agents
+            that do not run JavaScript. Keep it saying the same as the limited-mode guest landing
+            (GuestLanding.js, sunset.landing.*).
+        -->
+        <div id="root">
+            <main id="crawler-summary">
+                <h1>MyNearWallet is in limited mode</h1>
+                <p>
+                    MyNearWallet has been sunset. Sending, staking and app approvals have ended.
+                    Your accounts and funds remain safe on NEAR.
+                </p>
+                <p>
+                    MyNearWallet no longer creates new accounts. New to NEAR? Get started with
+                    <a href="https://meteorwallet.app">Meteor Wallet</a>, built by the team that
+                    has maintained MyNearWallet since 2023, or another NEAR wallet.
+                </p>
+                <p>
+                    Already have an account? Your recovery phrase, private key or Ledger device
+                    works directly in Meteor Wallet.
+                    <a href="https://meteorwallet.app/mynearwallet-migration"
+                        >How to move your MyNearWallet account to Meteor Wallet</a
+                    >
+                </p>
+                <p>
+                    <a href="https://www.mynearwallet.com/sunset">Learn more about the sunset</a>
+                    ·
+                    <a href="https://wallet.near.org">Other NEAR wallets</a>
+                </p>
+            </main>
+        </div>
         <div id="modal-root"></div>
         <!--
             This HTML file is a template.

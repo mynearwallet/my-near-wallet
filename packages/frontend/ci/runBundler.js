@@ -6,6 +6,7 @@ const Config = require('./config');
 const ParcelBundler = require('./ParcelBundler');
 const DIST_PATH = path.join(__dirname, '../dist');
 const WASM_PATH = path.join(__dirname, '../src/wasm/');
+const STATIC_PATH = path.join(__dirname, '../src/static/');
 
 const buildOutputPath = (filename) => {
     return path.join(DIST_PATH, filename);
@@ -47,6 +48,15 @@ const runBundler = async () => {
         path.join(path.resolve(bundler.distDir), 'version.json'),
         JSON.stringify({ buildId })
     );
+
+    // Plain files served as they are (robots.txt, llms.txt). Without them every path,
+    // these included, falls back to the app's index.html.
+    for (const filename of fs.readdirSync(STATIC_PATH)) {
+        fs.copyFileSync(
+            path.join(STATIC_PATH, filename),
+            path.join(path.resolve(bundler.distDir), filename)
+        );
+    }
 
     fs.copyFileSync(
         buildWasmSourcePath('multisig.wasm'),

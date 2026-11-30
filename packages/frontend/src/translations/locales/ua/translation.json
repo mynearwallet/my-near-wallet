@@ -1890,10 +1890,12 @@
         },
         "landing": {
             "existingAccount": "Уже маєте акаунт? Ваша фраза відновлення, приватний ключ або пристрій Ledger працюють безпосередньо в Meteor Wallet.",
+            "guidesLabel": "Покрокова інструкція:",
             "limitedMode": {
                 "description": "Надсилання, стейкінг і підтвердження застосунків припинено. Ваші акаунти й кошти в безпеці в NEAR.",
                 "title": "MyNearWallet працює в обмеженому режимі"
             },
+            "migrationGuide": "Перейти на Meteor Wallet",
             "noNewAccounts": "MyNearWallet більше не створює нові акаунти. Вперше в NEAR? Почніть із Meteor Wallet.",
             "otherWallets": "Інші гаманці NEAR"
         },

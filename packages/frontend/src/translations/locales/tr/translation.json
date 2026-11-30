@@ -1752,10 +1752,12 @@
         },
         "landing": {
             "existingAccount": "Zaten bir hesabınız var mı? Kurtarma ifadeniz, özel anahtarınız veya Ledger cihazınız doğrudan Meteor Wallet'ta çalışır.",
+            "guidesLabel": "Adım adım rehber:",
             "limitedMode": {
                 "description": "Gönderim, stake ve uygulama onayları sona erdi. Hesaplarınız ve fonlarınız NEAR'da güvende.",
                 "title": "MyNearWallet sınırlı modda"
             },
+            "migrationGuide": "Meteor Wallet'a geçin",
             "noNewAccounts": "MyNearWallet artık yeni hesap oluşturmuyor. NEAR'da yeni misiniz? Meteor Wallet ile başlayın.",
             "otherWallets": "Diğer NEAR cüzdanları"
         },

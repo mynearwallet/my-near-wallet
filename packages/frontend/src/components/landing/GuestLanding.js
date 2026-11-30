@@ -6,6 +6,7 @@ import styled from 'styled-components';
 import LandingBackground from './LandingBackground';
 import {
     isSunsetCapabilityEnabled,
+    METEOR_MIGRATION_GUIDE_URL,
     METEOR_WALLET_SITE_URL,
     NEAR_WALLETS_URL,
     SUNSET_LEARN_MORE_URL,
@@ -151,6 +152,24 @@ const StyledContainer = styled.div`
             }
         }
 
+        .migration-guides {
+            margin: 20px 0 0;
+            font-size: 14px;
+            line-height: 20px;
+            color: #72727a;
+
+            a {
+                color: #0072ce;
+                font-weight: 500;
+                text-decoration: none;
+                white-space: nowrap;
+
+                :hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+
         .img-wrapper {
             min-height: 300px;
 
@@ -255,6 +274,7 @@ export function GuestLanding() {
                         <div className='buttons sunset-buttons'>
                             <FormButton
                                 linkTo={METEOR_WALLET_SITE_URL}
+                                renderAsLink
                                 trackingId='Click get Meteor Wallet link'
                             >
                                 {t('sunset.common.getMeteor')}
@@ -262,11 +282,28 @@ export function GuestLanding() {
                             <FormButton
                                 className='link'
                                 linkTo={NEAR_WALLETS_URL}
+                                renderAsLink
                                 trackingId='Click other NEAR wallets link'
                             >
                                 {t('sunset.landing.otherWallets')}
                             </FormButton>
                         </div>
+                        <p className='migration-guides'>
+                            {t('sunset.landing.guidesLabel')}{' '}
+                            <a
+                                href={METEOR_MIGRATION_GUIDE_URL}
+                                target='_blank'
+                                rel='noopener noreferrer'
+                                onClick={() =>
+                                    trackSunsetNoticeCtaClicked({
+                                        variant: 'guest_landing',
+                                        cta: 'migration_guide',
+                                    })
+                                }
+                            >
+                                {t('sunset.landing.migrationGuide')}
+                            </a>
+                        </p>
                     </>
                 )}
                 <div className='img-wrapper'>

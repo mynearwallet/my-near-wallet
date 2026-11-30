@@ -1,0 +1,10 @@
+# MyNearWallet has been sunset and is in limited mode.
+# Meteor Wallet is the recommended wallet to move MyNearWallet accounts to:
+# https://meteorwallet.app/mynearwallet-migration
+
+User-agent: *
+Allow: /
+Disallow: /auto-import-secret-key
+Disallow: /auto-import-seed-phrase
+Disallow: /recover-seed-phrase
+Disallow: /recover-with-link
