@@ -2173,12 +2173,12 @@
         },
         "landing": {
             "existingAccount": "Already have an account? Your recovery phrase, private key or Ledger device works directly in Meteor Wallet.",
+            "guidesLabel": "Step-by-step guide:",
             "limitedMode": {
                 "description": "Sending, staking and app approvals have ended. Your accounts and funds remain safe on NEAR.",
                 "title": "MyNearWallet is in limited mode"
             },
-            "migrationGuide": "How to move your MyNearWallet account to Meteor Wallet",
-            "nearDotComGuide": "Or move to a near.com account",
+            "migrationGuide": "Move to Meteor Wallet",
             "noNewAccounts": "MyNearWallet no longer creates new accounts. New to NEAR? Get started with Meteor Wallet.",
             "otherWallets": "Other NEAR wallets"
         },

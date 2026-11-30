@@ -1728,12 +1728,12 @@
         },
         "landing": {
             "existingAccount": "Đã có tài khoản? Cụm từ khôi phục, khóa riêng tư hoặc thiết bị Ledger của bạn dùng được trực tiếp trong Meteor Wallet.",
+            "guidesLabel": "Hướng dẫn từng bước:",
             "limitedMode": {
                 "description": "Gửi tiền, staking và phê duyệt ứng dụng đã kết thúc. Tài khoản và tiền của bạn vẫn an toàn trên NEAR.",
                 "title": "MyNearWallet đang ở chế độ giới hạn"
             },
-            "migrationGuide": "Cách chuyển tài khoản MyNearWallet sang Meteor Wallet",
-            "nearDotComGuide": "Hoặc chuyển sang tài khoản near.com",
+            "migrationGuide": "Chuyển sang Meteor Wallet",
             "noNewAccounts": "MyNearWallet không còn tạo tài khoản mới. Mới dùng NEAR? Hãy bắt đầu với Meteor Wallet.",
             "otherWallets": "Các ví NEAR khác"
         },

@@ -8,7 +8,6 @@ import {
     isSunsetCapabilityEnabled,
     METEOR_MIGRATION_GUIDE_URL,
     METEOR_WALLET_SITE_URL,
-    NEAR_DOT_COM_GUIDE_PATH,
     NEAR_WALLETS_URL,
     SUNSET_LEARN_MORE_URL,
     SUNSET_PHASE,
@@ -153,6 +152,24 @@ const StyledContainer = styled.div`
             }
         }
 
+        .migration-guides {
+            margin: 20px 0 0;
+            font-size: 14px;
+            line-height: 20px;
+            color: #72727a;
+
+            a {
+                color: #0072ce;
+                font-weight: 500;
+                text-decoration: none;
+                white-space: nowrap;
+
+                :hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+
         .img-wrapper {
             min-height: 300px;
 
@@ -239,36 +256,6 @@ export function GuestLanding() {
                                 <p className='learn-more-line'>
                                     <a
                                         className='learn-more'
-                                        href={METEOR_MIGRATION_GUIDE_URL}
-                                        target='_blank'
-                                        rel='noopener noreferrer'
-                                        onClick={() =>
-                                            trackSunsetNoticeCtaClicked({
-                                                variant: 'guest_landing',
-                                                cta: 'migration_guide',
-                                            })
-                                        }
-                                    >
-                                        {t('sunset.landing.migrationGuide')}
-                                    </a>
-                                </p>
-                                <p className='learn-more-line'>
-                                    <a
-                                        className='learn-more'
-                                        href={NEAR_DOT_COM_GUIDE_PATH}
-                                        onClick={() =>
-                                            trackSunsetNoticeCtaClicked({
-                                                variant: 'guest_landing',
-                                                cta: 'near_dot_com_guide',
-                                            })
-                                        }
-                                    >
-                                        {t('sunset.landing.nearDotComGuide')}
-                                    </a>
-                                </p>
-                                <p className='learn-more-line'>
-                                    <a
-                                        className='learn-more'
                                         href={SUNSET_LEARN_MORE_URL}
                                         target='_blank'
                                         rel='noopener noreferrer'
@@ -301,6 +288,24 @@ export function GuestLanding() {
                                 {t('sunset.landing.otherWallets')}
                             </FormButton>
                         </div>
+                        <p className='migration-guides'>
+                            <span className='label'>
+                                {t('sunset.landing.guidesLabel')}
+                            </span>{' '}
+                            <a
+                                href={METEOR_MIGRATION_GUIDE_URL}
+                                target='_blank'
+                                rel='noopener noreferrer'
+                                onClick={() =>
+                                    trackSunsetNoticeCtaClicked({
+                                        variant: 'guest_landing',
+                                        cta: 'migration_guide',
+                                    })
+                                }
+                            >
+                                {t('sunset.landing.migrationGuide')}
+                            </a>
+                        </p>
                     </>
                 )}
                 <div className='img-wrapper'>
