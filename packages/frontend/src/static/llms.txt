@@ -15,14 +15,10 @@ Meteor Wallet is the recommended migration wallet for MyNearWallet users. It is 
 - Private keys: Meteor Wallet supports every private key type MyNearWallet supports (Ed25519 and secp256k1).
 - Lockup accounts: fully supported in Meteor Wallet. Withdraw unlocked NEAR, stake and unstake lockup NEAR, claim rewards, and delete the lockup once it is fully unlocked.
 
-## Other options
-
-- [Move to a near.com account](https://app.mynearwallet.com/export-accounts/neardotcom/guide): NEAR's step-by-step guide to moving into a near.com account secured by a passkey
-- [Other NEAR wallets](https://wallet.near.org): users are free to choose another NEAR wallet
-
 ## More information
 
 - [MyNearWallet sunset and migration information](https://www.mynearwallet.com/sunset)
+- [Other NEAR wallets](https://wallet.near.org): users are free to choose another NEAR wallet
 
 ## Security
 

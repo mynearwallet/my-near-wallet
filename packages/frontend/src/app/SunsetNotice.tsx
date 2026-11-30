@@ -13,6 +13,7 @@ import {
     trackSunsetNoticeShown,
 } from '../components/sunset/sunsetAnalytics';
 import { usePhase3Date } from '../components/sunset/sunsetDates';
+import MigrationMark from '../components/sunset/MigrationMark';
 import { isSunsetPromptFreePath } from '../components/sunset/sunsetRoutes';
 import SunsetIcon from '../components/sunset/SunsetIcon';
 import { SUNSET_LEARN_MORE_URL, SUNSET_PHASE } from '../config/sunset';
@@ -33,6 +34,43 @@ const CADENCE = {
 
 const Container = styled.div`
     text-align: left;
+
+    /* With the MyNearWallet → Meteor Wallet band the notice reads as one centred card. */
+    &.centered {
+        text-align: center;
+
+        .title {
+            margin: 24px 0 12px;
+        }
+
+        /* Even line lengths instead of a one-word last line. */
+        .title,
+        p {
+            text-wrap: balance;
+        }
+
+        .divider {
+            display: none;
+        }
+
+        .anti-phishing {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            margin-top: 6px;
+            padding: 12px 14px;
+            border-radius: 12px;
+            background-color: #f6f6f7;
+            text-align: left;
+            text-wrap: pretty;
+
+            svg {
+                flex: none;
+                margin-top: 2px;
+                color: #8e8e93;
+            }
+        }
+    }
 
     .title {
         font-weight: 600;
@@ -69,6 +107,23 @@ const Container = styled.div`
         text-align: center;
     }
 `;
+
+function LockIcon() {
+    return (
+        <svg width='14' height='16' viewBox='0 0 14 16' fill='none' aria-hidden='true'>
+            <rect
+                x='1'
+                y='7'
+                width='12'
+                height='8'
+                rx='2'
+                stroke='currentColor'
+                strokeWidth='1.5'
+            />
+            <path d='M4 7V5a3 3 0 0 1 6 0v2' stroke='currentColor' strokeWidth='1.5' />
+        </svg>
+    );
+}
 
 function cadenceStore() {
     const cadence = CADENCE[SUNSET_PHASE];
@@ -137,8 +192,9 @@ function SunsetNoticeModal({ onClose }) {
     return (
         // @ts-ignore — Modal is a JS component without full prop typings
         <Modal id='modal-sunset-notice' isOpen onClose={onClose} modalSize='sm'>
-            <Container>
-                <SunsetIcon />
+            <Container className={SUNSET_PHASE >= 2 ? 'centered' : undefined}>
+                {/* From phase 2 the notice points users to Meteor Wallet, so show where they move. */}
+                {SUNSET_PHASE >= 2 ? <MigrationMark /> : <SunsetIcon />}
                 <h3 className='title'>{t(`${copy}.title`, { date: phase3Date })}</h3>
                 <hr className='divider' />
                 <div className='body'>
@@ -147,7 +203,10 @@ function SunsetNoticeModal({ onClose }) {
                     ))}
                 </div>
                 {SUNSET_PHASE >= 2 && (
-                    <p className='anti-phishing'>{t('sunset.notice.antiPhishing')}</p>
+                    <p className='anti-phishing'>
+                        <LockIcon />
+                        <span>{t('sunset.notice.antiPhishing')}</span>
+                    </p>
                 )}
                 <FormButtonGroup>
                     <FormButton

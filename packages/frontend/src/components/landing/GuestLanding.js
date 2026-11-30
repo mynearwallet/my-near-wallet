@@ -289,9 +289,7 @@ export function GuestLanding() {
                             </FormButton>
                         </div>
                         <p className='migration-guides'>
-                            <span className='label'>
-                                {t('sunset.landing.guidesLabel')}
-                            </span>{' '}
+                            {t('sunset.landing.guidesLabel')}{' '}
                             <a
                                 href={METEOR_MIGRATION_GUIDE_URL}
                                 target='_blank'
