@@ -353,6 +353,12 @@ const CustomButton = styled.button`
             display: inline;
             color: #0072ce;
 
+            /* renderAsLink: an <a> needs flex to keep min-height and centre its text like the button. */
+            &[href] {
+                display: inline-flex;
+                align-items: center;
+            }
+
             :hover,
             :focus {
                 color: #0072ce;

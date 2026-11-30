@@ -70,10 +70,9 @@
         />
         <link href="./index.css" rel="stylesheet" />
         <style>
-            /* The pre-render text in #root (replaced once React mounts). */
-            #root > main a {
-                color: #0072ce;
-                text-decoration: underline;
+            /* Crawler-only copy in #root: never shown to visitors, React replaces it on mount. */
+            #crawler-summary {
+                display: none;
             }
         </style>
     </head>
@@ -81,15 +80,13 @@
     <body>
         <noscript>You need to enable JavaScript to run this app.</noscript>
         <!--
-            Shown until React mounts (ReactDOM.render replaces it), and read by crawlers and AI
-            agents that do not run JavaScript. Keep it saying the same as the limited-mode guest
-            landing (GuestLanding.js, sunset.landing.*).
+            Hidden from visitors and replaced when React mounts; read by crawlers and AI agents
+            that do not run JavaScript. Keep it saying the same as the limited-mode guest landing
+            (GuestLanding.js, sunset.landing.*).
         -->
         <div id="root">
-            <main
-                style="max-width: 640px; margin: 80px auto; padding: 0 24px; text-align: center; font-family: Inter, system-ui, sans-serif; color: #3f4045; line-height: 1.6"
-            >
-                <h1 style="font-weight: 600; color: #24272a">MyNearWallet is in limited mode</h1>
+            <main id="crawler-summary">
+                <h1>MyNearWallet is in limited mode</h1>
                 <p>
                     MyNearWallet has been sunset. Sending, staking and app approvals have ended.
                     Your accounts and funds remain safe on NEAR.
@@ -105,9 +102,6 @@
                     <a href="https://meteorwallet.app/mynearwallet-migration"
                         >How to move your MyNearWallet account to Meteor Wallet</a
                     >
-                </p>
-                <p>
-                    <a href="/export-accounts/neardotcom/guide">Or move to a near.com account</a>
                 </p>
                 <p>
                     <a href="https://www.mynearwallet.com/sunset">Learn more about the sunset</a>

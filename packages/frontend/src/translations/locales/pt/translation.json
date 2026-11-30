@@ -1794,12 +1794,12 @@
         },
         "landing": {
             "existingAccount": "Já tem uma conta? Sua frase de recuperação, chave privada ou dispositivo Ledger funciona diretamente na Meteor Wallet.",
+            "guidesLabel": "Guia passo a passo:",
             "limitedMode": {
                 "description": "Envios, staking e aprovações de apps foram encerrados. Suas contas e fundos continuam seguros na NEAR.",
                 "title": "A MyNearWallet está em modo limitado"
             },
-            "migrationGuide": "Como transferir sua conta MyNearWallet para a Meteor Wallet",
-            "nearDotComGuide": "Ou mude para uma conta near.com",
+            "migrationGuide": "Mudar para a Meteor Wallet",
             "noNewAccounts": "A MyNearWallet não cria mais novas contas. Novo na NEAR? Comece com a Meteor Wallet.",
             "otherWallets": "Outras carteiras NEAR"
         },
