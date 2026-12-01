@@ -1842,11 +1842,13 @@
         "retired": {
             "addRecoveryMethod": {
                 "hint": "Sua frase de recuperação e suas chaves atuais continuam funcionando. Depois de mover sua conta, você pode gerenciar as chaves dela na nova carteira.",
+                "pageTitle": "Gerencie as chaves da sua conta NEAR na Meteor Wallet",
                 "title": "Não é mais possível adicionar chaves e métodos de recuperação"
             },
             "body": "A MyNearWallet está sendo descontinuada. Este recurso foi desativado para que você possa se concentrar em mover suas contas para uma carteira compatível. Seus fundos estão seguros na sua conta na NEAR.",
             "buy": {
                 "hint": "Depois que sua conta for movida, você pode comprar NEAR na Meteor Wallet ou em uma corretora.",
+                "pageTitle": "Compre NEAR na Meteor Wallet",
                 "title": "A compra de NEAR não está mais disponível"
             },
             "createAccount": {
@@ -1861,36 +1863,44 @@
             },
             "explore": {
                 "hint": "Depois de mover sua conta, você pode descobrir apps NEAR pela Meteor Wallet.",
+                "pageTitle": "Explore apps NEAR na Meteor Wallet",
                 "title": "A página Explore não está mais disponível"
             },
             "linkdropClaim": {
                 "hint": "Resgate este link com a Meteor Wallet ou outra carteira NEAR. Até ser resgatado, os fundos continuam vinculados ao link.",
+                "pageTitle": "Resgate um link NEAR com a Meteor Wallet",
                 "title": "Links NEAR não podem mais ser resgatados aqui"
             },
             "manageLedger": {
                 "hint": "Se sua conta já é protegida por um Ledger, conecte o mesmo Ledger na Meteor Wallet ou em qualquer carteira NEAR compatível com Ledger. Nenhuma chave precisa ser movida.",
+                "pageTitle": "Use seu Ledger com NEAR na Meteor Wallet",
                 "title": "A configuração do Ledger não está mais disponível"
             },
             "phase3Body": "A MyNearWallet agora está em modo limitado.",
             "receive": {
                 "hint": "O recebimento pela MyNearWallet foi encerrado. Sua conta continua existindo na NEAR, então tudo o que for enviado a ela chega on-chain e fica disponível na carteira para a qual você se mudar.",
+                "pageTitle": "Receba NEAR na Meteor Wallet",
                 "title": "A página Receber não está mais disponível"
             },
             "send": {
                 "hint": "Depois de mover sua conta, você pode enviar NEAR e tokens pela Meteor Wallet. Até lá, seus fundos ficam seguros na sua conta.",
+                "pageTitle": "Envie NEAR e tokens com a Meteor Wallet",
                 "title": "Os envios não estão mais disponíveis"
             },
             "stakeDeposit": {
                 "hint": "Seu staking atual está seguro. Você ainda pode fazer unstake e sacar na MyNearWallet até {{date}}, ou gerenciar seu staking pela nova carteira a qualquer momento.",
+                "pageTitle": "Faça staking de NEAR na Meteor Wallet",
                 "phase3Hint": "Seu staking atual está seguro na sua conta. Depois de mover sua conta, você pode gerenciá-lo pela nova carteira.",
                 "title": "Novos stakings não estão mais disponíveis"
             },
             "stakeManage": {
                 "hint": "Seu staking está seguro na sua conta e você ainda pode vê-lo na MyNearWallet. Depois de mover sua conta, você pode fazer unstake, sacar e resgatar recompensas pela nova carteira.",
+                "pageTitle": "Retire o staking e saque NEAR na Meteor Wallet",
                 "title": "As ações de staking não estão mais disponíveis"
             },
             "swap": {
                 "hint": "Depois de mover sua conta, você pode trocar tokens na Meteor Wallet.",
+                "pageTitle": "Troque tokens NEAR na Meteor Wallet",
                 "title": "As trocas não estão mais disponíveis"
             }
         },

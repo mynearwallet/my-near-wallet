@@ -2060,11 +2060,13 @@
         "retired": {
             "addRecoveryMethod": {
                 "hint": "您现有的助记词和密钥仍然有效。迁移账户后，您可以在新钱包中管理其密钥。",
+                "pageTitle": "在 Meteor Wallet 中管理 NEAR 账户密钥",
                 "title": "已无法添加密钥和恢复方式"
             },
             "body": "MyNearWallet 即将停止服务。此功能已关闭，以便您专注于将账户迁移到受支持的钱包。您的资金在 NEAR 上的账户中是安全的。",
             "buy": {
                 "hint": "账户迁移后，您可以在 Meteor Wallet 或交易所购买 NEAR。",
+                "pageTitle": "在 Meteor Wallet 中购买 NEAR",
                 "title": "购买 NEAR 功能已不可用"
             },
             "createAccount": {
@@ -2079,36 +2081,44 @@
             },
             "explore": {
                 "hint": "迁移账户后，您可以在 Meteor Wallet 中发现 NEAR 应用。",
+                "pageTitle": "在 Meteor Wallet 中探索 NEAR 应用",
                 "title": "Explore 页面已不可用"
             },
             "linkdropClaim": {
                 "hint": "请使用 Meteor Wallet 或其他 NEAR 钱包领取此链接。在领取之前，资金会一直保留在该链接中。",
+                "pageTitle": "用 Meteor Wallet 领取 NEAR 链接",
                 "title": "已无法在此领取 NEAR 链接"
             },
             "manageLedger": {
                 "hint": "如果您的账户已由 Ledger 保护，请在 Meteor Wallet 或任何支持 Ledger 的 NEAR 钱包中连接同一台 Ledger。无需转移任何密钥。",
+                "pageTitle": "在 Meteor Wallet 中使用 Ledger 管理 NEAR",
                 "title": "Ledger 设置已不可用"
             },
             "phase3Body": "MyNearWallet 现已进入受限模式。",
             "receive": {
                 "hint": "通过 MyNearWallet 接收已结束。您的账户仍然存在于 NEAR 上，因此发送到该账户的任何资产都会在链上到账，并可在您迁移到的钱包中使用。",
+                "pageTitle": "在 Meteor Wallet 中接收 NEAR",
                 "title": "接收页面已不可用"
             },
             "send": {
                 "hint": "迁移账户后，您可以在 Meteor Wallet 中发送 NEAR 和代币。在此之前，您的资金安全地保存在您的账户中。",
+                "pageTitle": "用 Meteor Wallet 发送 NEAR 和代币",
                 "title": "转账功能已不可用"
             },
             "stakeDeposit": {
                 "hint": "您现有的质押是安全的。在 {{date}} 之前，您仍可在 MyNearWallet 中解除质押并提取，也可以随时在新钱包中管理质押。",
+                "pageTitle": "在 Meteor Wallet 中质押 NEAR",
                 "phase3Hint": "您现有的质押安全地保存在您的账户中。迁移账户后，您可以在新钱包中管理它。",
                 "title": "新的质押已不可用"
             },
             "stakeManage": {
                 "hint": "您的质押安全地保存在账户中，您仍可在 MyNearWallet 中查看。迁移账户后，您可以在新钱包中解除质押、提取和领取奖励。",
+                "pageTitle": "在 Meteor Wallet 中解除质押并提取 NEAR",
                 "title": "质押操作已不可用"
             },
             "swap": {
                 "hint": "迁移账户后，您可以在 Meteor Wallet 中兑换代币。",
+                "pageTitle": "在 Meteor Wallet 中兑换 NEAR 代币",
                 "title": "兑换功能已不可用"
             }
         },

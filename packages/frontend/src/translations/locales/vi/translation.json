@@ -1776,11 +1776,13 @@
         "retired": {
             "addRecoveryMethod": {
                 "hint": "Cụm từ khôi phục và các khóa hiện có của bạn vẫn hoạt động. Sau khi chuyển tài khoản, bạn có thể quản lý khóa của tài khoản trong ví mới.",
+                "pageTitle": "Quản lý khóa tài khoản NEAR trong Meteor Wallet",
                 "title": "Không còn có thể thêm khóa và phương thức khôi phục"
             },
             "body": "MyNearWallet đang ngừng hoạt động. Tính năng này đã được tắt để bạn tập trung chuyển tài khoản sang một ví được hỗ trợ. Tiền của bạn vẫn an toàn trong tài khoản trên NEAR.",
             "buy": {
                 "hint": "Sau khi chuyển tài khoản, bạn có thể mua NEAR trong Meteor Wallet hoặc trên sàn giao dịch.",
+                "pageTitle": "Mua NEAR trong Meteor Wallet",
                 "title": "Không còn mua NEAR được nữa"
             },
             "createAccount": {
@@ -1795,36 +1797,44 @@
             },
             "explore": {
                 "hint": "Sau khi chuyển tài khoản, bạn có thể khám phá các ứng dụng NEAR từ Meteor Wallet.",
+                "pageTitle": "Khám phá ứng dụng NEAR trong Meteor Wallet",
                 "title": "Trang Explore không còn khả dụng"
             },
             "linkdropClaim": {
                 "hint": "Hãy nhận liên kết này bằng Meteor Wallet hoặc một ví NEAR khác. Cho đến khi được nhận, tiền vẫn gắn với liên kết.",
+                "pageTitle": "Nhận liên kết NEAR bằng Meteor Wallet",
                 "title": "Không còn có thể nhận liên kết NEAR tại đây"
             },
             "manageLedger": {
                 "hint": "Nếu tài khoản của bạn đã được bảo vệ bằng Ledger, hãy kết nối cùng thiết bị Ledger đó trong Meteor Wallet hoặc bất kỳ ví NEAR nào hỗ trợ Ledger. Không cần chuyển khóa nào.",
+                "pageTitle": "Dùng Ledger với NEAR trong Meteor Wallet",
                 "title": "Thiết lập Ledger không còn khả dụng"
             },
             "phase3Body": "MyNearWallet hiện đang ở chế độ giới hạn.",
             "receive": {
                 "hint": "Việc nhận tiền qua MyNearWallet đã kết thúc. Tài khoản của bạn vẫn tồn tại trên NEAR, nên mọi thứ gửi đến đều được ghi on-chain và có sẵn trong ví mà bạn chuyển sang.",
+                "pageTitle": "Nhận NEAR trong Meteor Wallet",
                 "title": "Trang Nhận không còn khả dụng"
             },
             "send": {
                 "hint": "Sau khi chuyển tài khoản, bạn có thể gửi NEAR và token từ Meteor Wallet. Cho đến lúc đó, tiền của bạn vẫn an toàn trong tài khoản.",
+                "pageTitle": "Gửi NEAR và token bằng Meteor Wallet",
                 "title": "Gửi tiền không còn khả dụng"
             },
             "stakeDeposit": {
                 "hint": "Khoản stake hiện tại của bạn vẫn an toàn. Bạn vẫn có thể hủy stake và rút tiền trong MyNearWallet đến {{date}}, hoặc quản lý khoản stake từ ví mới bất cứ lúc nào.",
+                "pageTitle": "Stake NEAR trong Meteor Wallet",
                 "phase3Hint": "Khoản stake hiện tại của bạn vẫn an toàn trong tài khoản. Sau khi chuyển tài khoản, bạn có thể quản lý nó từ ví mới.",
                 "title": "Không còn staking mới được nữa"
             },
             "stakeManage": {
                 "hint": "Khoản stake của bạn vẫn an toàn trong tài khoản và bạn vẫn có thể xem nó trong MyNearWallet. Sau khi chuyển tài khoản, bạn có thể hủy stake, rút tiền và nhận phần thưởng từ ví mới.",
+                "pageTitle": "Hủy stake và rút NEAR trong Meteor Wallet",
                 "title": "Các thao tác staking không còn khả dụng"
             },
             "swap": {
                 "hint": "Sau khi chuyển tài khoản, bạn có thể hoán đổi token trong Meteor Wallet.",
+                "pageTitle": "Hoán đổi token NEAR trong Meteor Wallet",
                 "title": "Hoán đổi không còn khả dụng"
             }
         },
