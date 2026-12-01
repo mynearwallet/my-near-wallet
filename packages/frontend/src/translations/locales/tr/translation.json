@@ -1800,16 +1800,19 @@
         "retired": {
             "addRecoveryMethod": {
                 "hint": "Mevcut kurtarma ifadeniz ve anahtarlarınız çalışmaya devam eder. Hesabınızı taşıdıktan sonra anahtarlarını yeni cüzdanınızdan yönetebilirsiniz.",
+                "pageTitle": "NEAR hesap anahtarlarınızı Meteor Wallet'ta yönetin",
                 "title": "Anahtar ve kurtarma yöntemi ekleme artık kullanılamıyor"
             },
             "body": "MyNearWallet kullanımdan kaldırılıyor. Hesaplarınızı desteklenen bir cüzdana taşımaya odaklanabilmeniz için bu özellik kapatıldı. Fonlarınız NEAR'daki hesabınızda güvende.",
             "buy": {
                 "hint": "Hesabınız taşındıktan sonra Meteor Wallet'ta veya bir borsada NEAR satın alabilirsiniz.",
+                "pageTitle": "Meteor Wallet'ta NEAR satın alın",
                 "title": "NEAR satın alma artık kullanılamıyor"
             },
             "createAccount": {
                 "fundedHint": "Bir hesap oluşturmaya başlayıp ona zaten fon mu yatırdınız? Kurtarma ifadenizle Meteor Wallet'a içe aktarın. Fonlarınız güvende.",
                 "hint": "NEAR'da yeni misiniz? Meteor Wallet ile bir cüzdan oluşturabilirsiniz.",
+                "pageTitle": "Meteor Wallet'ta bir NEAR hesabı oluşturun",
                 "title": "Yeni hesap oluşturma sona erdi"
             },
             "enableTwoFactor": {
@@ -1818,36 +1821,44 @@
             },
             "explore": {
                 "hint": "Hesabınızı taşıdıktan sonra NEAR uygulamalarını Meteor Wallet'tan keşfedebilirsiniz.",
+                "pageTitle": "Meteor Wallet'ta NEAR uygulamalarını keşfedin",
                 "title": "Explore sayfası artık kullanılamıyor"
             },
             "linkdropClaim": {
                 "hint": "Bu bağlantıyı Meteor Wallet veya başka bir NEAR cüzdanıyla talep edin. Talep edilene kadar fonlar bağlantıda kalır.",
+                "pageTitle": "Bir NEAR bağlantısını Meteor Wallet ile talep edin",
                 "title": "NEAR bağlantıları artık burada talep edilemiyor"
             },
             "manageLedger": {
                 "hint": "Hesabınız zaten bir Ledger ile korunuyorsa, aynı Ledger'ı Meteor Wallet'a veya Ledger uyumlu herhangi bir NEAR cüzdanına bağlayın. Hiçbir anahtarın taşınması gerekmez.",
+                "pageTitle": "Ledger'ınızı Meteor Wallet'ta NEAR ile kullanın",
                 "title": "Ledger kurulumu artık kullanılamıyor"
             },
             "phase3Body": "MyNearWallet artık sınırlı modda.",
             "receive": {
                 "hint": "MyNearWallet üzerinden alma sona erdi. Hesabınız NEAR'da var olmaya devam ediyor; bu nedenle ona gönderilen her şey zincire ulaşır ve geçtiğiniz cüzdanda kullanılabilir olur.",
+                "pageTitle": "Meteor Wallet'ta NEAR'ı teslim alın",
                 "title": "Alma sayfası artık kullanılamıyor"
             },
             "send": {
                 "hint": "Hesabınızı taşıdıktan sonra Meteor Wallet'tan NEAR ve token gönderebilirsiniz. O zamana kadar fonlarınız hesabınızda güvende.",
+                "pageTitle": "Meteor Wallet ile NEAR ve token gönderin",
                 "title": "Gönderim artık kullanılamıyor"
             },
             "stakeDeposit": {
                 "hint": "Mevcut stake'iniz güvende. {{date}} tarihine kadar MyNearWallet'ta unstake ve çekim yapabilir ya da stake'inizi istediğiniz zaman yeni cüzdanınızdan yönetebilirsiniz.",
+                "pageTitle": "Meteor Wallet'ta NEAR stake edin",
                 "phase3Hint": "Mevcut stake'iniz hesabınızda güvende. Hesabınızı taşıdıktan sonra onu yeni cüzdanınızdan yönetebilirsiniz.",
                 "title": "Yeni stake artık kullanılamıyor"
             },
             "stakeManage": {
                 "hint": "Stake'iniz hesabınızda güvende ve onu MyNearWallet'ta görmeye devam edebilirsiniz. Hesabınızı taşıdıktan sonra yeni cüzdanınızdan unstake, çekim ve ödül talebi yapabilirsiniz.",
+                "pageTitle": "Meteor Wallet'ta NEAR'ı unstake edip çekin",
                 "title": "Stake işlemleri artık kullanılamıyor"
             },
             "swap": {
                 "hint": "Hesabınızı taşıdıktan sonra Meteor Wallet'ta token takası yapabilirsiniz.",
+                "pageTitle": "Meteor Wallet'ta NEAR token'larını takas edin",
                 "title": "Takas artık kullanılamıyor"
             }
         },

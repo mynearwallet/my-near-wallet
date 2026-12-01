@@ -85,7 +85,7 @@ export const hasActiveAccount = () => !!readActiveAccountId();
  * way forward, which is migrating for a signed-in user or getting Meteor Wallet for a guest.
  */
 export default function FeatureRetiredPage({ capability, route }) {
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
     const history = useHistory();
     const heading = useRef(null);
     const migration = useMigrationEntry();
@@ -93,6 +93,23 @@ export default function FeatureRetiredPage({ capability, route }) {
     const isSignedIn = hasActiveAccount();
     // Retired pages skip the sign-in guards, so the account may not be loaded into state yet.
     const accountId = useSelector(selectAccountId) || readActiveAccountId();
+
+    // Retired pages stay indexable, and search engines name them after their title. Where a
+    // capability has its own page title, it points searchers at Meteor Wallet instead of the
+    // shared app title.
+    const pageTitleKey = `sunset.retired.${capability}.pageTitle`;
+    const pageTitle = i18n.exists(pageTitleKey) ? t(pageTitleKey) : null;
+
+    useEffect(() => {
+        if (!pageTitle) {
+            return undefined;
+        }
+        const previousTitle = document.title;
+        document.title = pageTitle;
+        return () => {
+            document.title = previousTitle;
+        };
+    }, [pageTitle]);
 
     useEffect(() => {
         heading.current?.focus({ preventScroll: true });

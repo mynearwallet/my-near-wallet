@@ -41,4 +41,14 @@ describe('sunset locale parity', () => {
             }
         );
     });
+
+    it('names Meteor Wallet in every retired-page title', () => {
+        const pageTitles = Object.entries(englishSunset).filter(([key]) =>
+            key.endsWith('.pageTitle')
+        );
+        expect(pageTitles.length).toBeGreaterThan(0);
+        pageTitles.forEach(([key, title]) => {
+            expect([key, title.includes('Meteor Wallet')]).toEqual([key, true]);
+        });
+    });
 });

@@ -1908,16 +1908,19 @@
         "retired": {
             "addRecoveryMethod": {
                 "hint": "La frase di recupero e le chiavi esistenti continuano a funzionare. Dopo aver trasferito il tuo account, puoi gestirne le chiavi nel nuovo wallet.",
+                "pageTitle": "Gestisci le chiavi del tuo account NEAR in Meteor Wallet",
                 "title": "L'aggiunta di chiavi e metodi di recupero non è più disponibile"
             },
             "body": "MyNearWallet è in fase di dismissione. Questa funzione è stata disattivata così puoi concentrarti sul trasferimento dei tuoi account a un wallet supportato. I tuoi fondi sono al sicuro nel tuo account su NEAR.",
             "buy": {
                 "hint": "Una volta trasferito il tuo account, puoi acquistare NEAR in Meteor Wallet o su un exchange.",
+                "pageTitle": "Acquista NEAR in Meteor Wallet",
                 "title": "L'acquisto di NEAR non è più disponibile"
             },
             "createAccount": {
                 "fundedHint": "Hai iniziato a creare un account e lo hai già finanziato? Importalo in Meteor Wallet con la tua frase di recupero. I tuoi fondi sono al sicuro.",
                 "hint": "Nuovo su NEAR? Puoi creare un wallet con Meteor Wallet.",
+                "pageTitle": "Crea un account NEAR in Meteor Wallet",
                 "title": "La creazione di nuovi account è terminata"
             },
             "enableTwoFactor": {
@@ -1926,36 +1929,44 @@
             },
             "explore": {
                 "hint": "Dopo aver trasferito il tuo account, puoi scoprire le app NEAR da Meteor Wallet.",
+                "pageTitle": "Esplora le app NEAR in Meteor Wallet",
                 "title": "La pagina Explore non è più disponibile"
             },
             "linkdropClaim": {
                 "hint": "Riscatta questo link con Meteor Wallet o un altro wallet NEAR. Finché non viene riscattato, i fondi restano collegati al link.",
+                "pageTitle": "Riscatta un link NEAR con Meteor Wallet",
                 "title": "I link NEAR non possono più essere riscattati qui"
             },
             "manageLedger": {
                 "hint": "Se il tuo account è già protetto da un Ledger, collega lo stesso Ledger in Meteor Wallet o in qualsiasi wallet NEAR compatibile con Ledger. Nessuna chiave deve essere spostata.",
+                "pageTitle": "Usa il tuo Ledger con NEAR in Meteor Wallet",
                 "title": "La configurazione di Ledger non è più disponibile"
             },
             "phase3Body": "MyNearWallet è ora in modalità limitata.",
             "receive": {
                 "hint": "La ricezione tramite MyNearWallet è terminata. Il tuo account esiste ancora su NEAR, quindi tutto ciò che vi viene inviato arriva on-chain ed è disponibile nel wallet in cui ti trasferisci.",
+                "pageTitle": "Ricevi NEAR in Meteor Wallet",
                 "title": "La pagina Ricevi non è più disponibile"
             },
             "send": {
                 "hint": "Dopo aver trasferito il tuo account, puoi inviare NEAR e token da Meteor Wallet. Fino ad allora, i tuoi fondi restano al sicuro nel tuo account.",
+                "pageTitle": "Invia NEAR e token con Meteor Wallet",
                 "title": "Gli invii non sono più disponibili"
             },
             "stakeDeposit": {
                 "hint": "Il tuo staking attuale è al sicuro. Puoi ancora fare unstake e prelevare in MyNearWallet fino al {{date}}, oppure gestire il tuo staking dal nuovo wallet in qualsiasi momento.",
+                "pageTitle": "Fai staking di NEAR in Meteor Wallet",
                 "phase3Hint": "Il tuo staking attuale è al sicuro nel tuo account. Dopo aver trasferito il tuo account, puoi gestirlo dal nuovo wallet.",
                 "title": "Il nuovo staking non è più disponibile"
             },
             "stakeManage": {
                 "hint": "Il tuo staking è al sicuro nel tuo account e puoi ancora vederlo in MyNearWallet. Dopo aver trasferito il tuo account, puoi fare unstake, prelevare e riscattare le ricompense dal nuovo wallet.",
+                "pageTitle": "Annulla lo staking e preleva NEAR in Meteor Wallet",
                 "title": "Le operazioni di staking non sono più disponibili"
             },
             "swap": {
                 "hint": "Dopo aver trasferito il tuo account, puoi scambiare token in Meteor Wallet.",
+                "pageTitle": "Scambia token NEAR in Meteor Wallet",
                 "title": "Gli scambi non sono più disponibili"
             }
         },

@@ -2221,16 +2221,19 @@
         "retired": {
             "addRecoveryMethod": {
                 "hint": "Your existing recovery phrase and keys keep working. After you move your account, you can manage its keys in your new wallet.",
+                "pageTitle": "Manage your NEAR account keys in Meteor Wallet",
                 "title": "Adding keys and recovery methods is no longer available"
             },
             "body": "MyNearWallet is being retired. This feature has been switched off so you can focus on moving your accounts to a supported wallet. Your funds are safe in your account on NEAR.",
             "buy": {
                 "hint": "Once your account has moved, you can buy NEAR in Meteor Wallet or on an exchange.",
+                "pageTitle": "Buy NEAR in Meteor Wallet",
                 "title": "Buying NEAR is no longer available"
             },
             "createAccount": {
                 "fundedHint": "Started creating an account and already funded it? Import it into Meteor Wallet with your recovery phrase. Your funds are safe.",
                 "hint": "New to NEAR? You can create a wallet with Meteor Wallet.",
+                "pageTitle": "Create a NEAR account in Meteor Wallet",
                 "title": "Creating new accounts has ended"
             },
             "enableTwoFactor": {
@@ -2239,36 +2242,44 @@
             },
             "explore": {
                 "hint": "After you move your account, you can discover NEAR apps from Meteor Wallet.",
+                "pageTitle": "Explore NEAR apps in Meteor Wallet",
                 "title": "The Explore page is no longer available"
             },
             "linkdropClaim": {
                 "hint": "Claim this link with Meteor Wallet or another NEAR wallet. Until it is claimed, the funds stay with the link.",
+                "pageTitle": "Claim a NEAR link with Meteor Wallet",
                 "title": "NEAR links can no longer be claimed here"
             },
             "manageLedger": {
                 "hint": "If your account is already secured by a Ledger, connect the same Ledger in Meteor Wallet or any Ledger-compatible NEAR wallet. No key needs to move.",
+                "pageTitle": "Use your Ledger with NEAR in Meteor Wallet",
                 "title": "Ledger setup is no longer available"
             },
             "phase3Body": "MyNearWallet is now in limited mode.",
             "receive": {
                 "hint": "Receiving through MyNearWallet has ended. Your account still exists on NEAR, so anything sent to it arrives on-chain and is available in whichever wallet you move to.",
+                "pageTitle": "Receive NEAR in Meteor Wallet",
                 "title": "The Receive page is no longer available"
             },
             "send": {
                 "hint": "After you move your account, you can send NEAR and tokens from Meteor Wallet. Until then, your funds are safe in your account.",
+                "pageTitle": "Send NEAR and tokens with Meteor Wallet",
                 "title": "Sending is no longer available"
             },
             "stakeDeposit": {
                 "hint": "Your existing stake is safe. You can still unstake and withdraw in MyNearWallet until {{date}}, or manage your stake from your new wallet at any time.",
+                "pageTitle": "Stake NEAR in Meteor Wallet",
                 "phase3Hint": "Your existing stake is safe in your account. After you move your account, you can manage it from your new wallet.",
                 "title": "New staking is no longer available"
             },
             "stakeManage": {
                 "hint": "Your stake is safe in your account, and you can still see it in MyNearWallet. After you move your account, you can unstake, withdraw and claim rewards from your new wallet.",
+                "pageTitle": "Unstake and withdraw NEAR in Meteor Wallet",
                 "title": "Staking actions are no longer available"
             },
             "swap": {
                 "hint": "After you move your account, you can swap tokens in Meteor Wallet.",
+                "pageTitle": "Swap NEAR tokens in Meteor Wallet",
                 "title": "Swaps are no longer available"
             }
         },
