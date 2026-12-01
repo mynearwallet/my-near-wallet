@@ -1810,6 +1810,7 @@
             "createAccount": {
                 "fundedHint": "Bir hesap oluşturmaya başlayıp ona zaten fon mu yatırdınız? Kurtarma ifadenizle Meteor Wallet'a içe aktarın. Fonlarınız güvende.",
                 "hint": "NEAR'da yeni misiniz? Meteor Wallet ile bir cüzdan oluşturabilirsiniz.",
+                "pageTitle": "Meteor Wallet'ta bir NEAR hesabı oluşturun",
                 "title": "Yeni hesap oluşturma sona erdi"
             },
             "enableTwoFactor": {

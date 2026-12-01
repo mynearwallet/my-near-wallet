@@ -2231,6 +2231,7 @@
             "createAccount": {
                 "fundedHint": "Started creating an account and already funded it? Import it into Meteor Wallet with your recovery phrase. Your funds are safe.",
                 "hint": "New to NEAR? You can create a wallet with Meteor Wallet.",
+                "pageTitle": "Create a NEAR account in Meteor Wallet",
                 "title": "Creating new accounts has ended"
             },
             "enableTwoFactor": {

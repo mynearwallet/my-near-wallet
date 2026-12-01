@@ -1786,6 +1786,7 @@
             "createAccount": {
                 "fundedHint": "Đã bắt đầu tạo tài khoản và đã nạp tiền vào đó? Hãy nhập tài khoản vào Meteor Wallet bằng cụm từ khôi phục. Tiền của bạn vẫn an toàn.",
                 "hint": "Mới dùng NEAR? Bạn có thể tạo ví bằng Meteor Wallet.",
+                "pageTitle": "Tạo tài khoản NEAR trong Meteor Wallet",
                 "title": "Đã ngừng tạo tài khoản mới"
             },
             "enableTwoFactor": {

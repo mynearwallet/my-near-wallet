@@ -1852,6 +1852,7 @@
             "createAccount": {
                 "fundedHint": "Começou a criar uma conta e já depositou fundos nela? Importe-a na Meteor Wallet com sua frase de recuperação. Seus fundos estão seguros.",
                 "hint": "Novo na NEAR? Você pode criar uma carteira com a Meteor Wallet.",
+                "pageTitle": "Crie uma conta NEAR na Meteor Wallet",
                 "title": "A criação de novas contas foi encerrada"
             },
             "enableTwoFactor": {

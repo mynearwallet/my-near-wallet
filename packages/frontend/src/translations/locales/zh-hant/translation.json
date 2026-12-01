@@ -2070,6 +2070,7 @@
             "createAccount": {
                 "fundedHint": "已經開始建立帳戶並儲值了？請使用助記詞將其匯入 Meteor Wallet。您的資金是安全的。",
                 "hint": "初次使用 NEAR？您可以使用 Meteor Wallet 建立錢包。",
+                "pageTitle": "在 Meteor Wallet 中建立 NEAR 帳戶",
                 "title": "已停止建立新帳戶"
             },
             "enableTwoFactor": {

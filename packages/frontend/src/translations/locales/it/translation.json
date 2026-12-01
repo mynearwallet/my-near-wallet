@@ -1918,6 +1918,7 @@
             "createAccount": {
                 "fundedHint": "Hai iniziato a creare un account e lo hai già finanziato? Importalo in Meteor Wallet con la tua frase di recupero. I tuoi fondi sono al sicuro.",
                 "hint": "Nuovo su NEAR? Puoi creare un wallet con Meteor Wallet.",
+                "pageTitle": "Crea un account NEAR in Meteor Wallet",
                 "title": "La creazione di nuovi account è terminata"
             },
             "enableTwoFactor": {
