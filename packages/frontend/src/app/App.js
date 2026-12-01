@@ -89,6 +89,7 @@ import LoginWrapper from '../routes/LoginWrapper';
 import SetupLedgerNewAccountWrapper from '../routes/SetupLedgerNewAccountWrapper';
 import SetupPassphraseNewAccountWrapper from '../routes/SetupPassphraseNewAccountWrapper';
 import SetupRecoveryImplicitAccountWrapper from '../routes/SetupRecoveryImplicitAccountWrapper';
+import SignDelegateActionWrapper from '../routes/SignDelegateActionWrapper';
 import SignMessageWrapper from '../routes/SignMessageWrapper';
 import SignWrapper from '../routes/SignWrapper';
 import VerifyOwnerWrapper from '../routes/VerifyOwnerWrapper';
@@ -879,6 +880,11 @@ class Routing extends Component {
                                 path='/sign-message'
                                 component={SignMessageWrapper}
                                 retired={() => <DappRequestRetired kind='signMessage' />}
+                            />
+                            <PrivateRoute
+                                exact
+                                path='/sign-delegate-action'
+                                component={SignDelegateActionWrapper}
                             />
                             {WEB3AUTH_FEATURE_ENABLED && (
                                 <SunsetGatedRoute
